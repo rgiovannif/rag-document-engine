@@ -1,0 +1,8 @@
+langchain
+langchain-openai
+langchain-google-genai
+langchain-community
+langchain-postgres
+pypdf
+python-dotenv
+psycopg[binary]

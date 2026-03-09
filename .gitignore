@@ -1,0 +1,12 @@
+# Ambientes Virtuais
+venv/
+env/
+.env/
+
+# Chaves de API e Segredos (MUITO IMPORTANTE)
+.env
+
+# Arquivos temporários do Python e do SO
+__pycache__/
+*.pyc
+.DS_Store
